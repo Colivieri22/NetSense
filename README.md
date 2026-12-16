@@ -39,6 +39,15 @@ Accuracy su KDDTest+: 78.2% (99.8% sulla validation).
   U2R su 126.000: senza correzioni la rete avrebbe imparato a ignorarli.
   Dando più peso agli errori sulle classi rare, la recall di U2R è arrivata
   a 0.60 (6 attacchi su 10 trovati).
+    
+## Dentro la rete, in 3D
+
+[Apri la visualizzazione interattiva](https://TUO-UTENTE.github.io/netsense/)
+
+40 connessioni di KDDTest+ attraversano la rete una alla volta. Ogni pallina
+è un neurone: più è grande e chiara, più è attivo. Le linee sono i
+collegamenti con il peso più forte. Le attivazioni sono lette con i forward
+hook di PyTorch, la scena è costruita con Plotly (`src/visualize3d.py`).
 
 
 ## Come eseguirlo
